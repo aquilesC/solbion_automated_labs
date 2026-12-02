@@ -36,3 +36,9 @@ This file outlines the project guidelines, technology stack, visual design const
 - **Every new page** needs `page_settings.page_title` and `page_settings.meta_description` in its `.agents/*.json` spec (used for `<title>`, meta description, social cards and `llms.txt`), and its spec must be added to the `specs` map in `themes/solbion/templates/llms.html`.
 - **Generated files:** `sitemap.xml` and `llms.txt` are Pelican direct templates (`sitemap.html`, `llms.html`); `robots.txt` lives in `content/extra/`. The social card is `content/extra/og-default.png` (1200×630).
 - **Analytics:** set `GOOGLE_ANALYTICS_ID` in `publishconf.py` only, so local builds never send hits.
+
+## Owner Decisions (2026-12-02; full log in `../DECISIONS.md`)
+- **D1: not founder.** Aquiles Carattino is not publicly the founder of Solbion (it conflicts with his full-time employment).
+  - Never call him founder or co-founder, and no `founder` property in the JSON-LD.
+  - Linking from Solbion to `https://www.aquiles.me/` (e.g. an author or advisor mention he approves) is allowed. www.aquiles.me will **not** link back.
+- **D4: AI crawlers allowed.** `content/extra/robots.txt` allows all search and training bots. In Cloudflare, keep "Block AI bots" off; if managed content signals are used, set `search=yes, ai-input=yes, ai-train=yes`.
