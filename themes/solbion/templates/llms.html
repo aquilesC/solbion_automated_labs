@@ -1,0 +1,17 @@
+# {{ SITENAME }}
+
+> {{ LANDING_PAGE_SPEC.page_settings.meta_description or "Solbion is the autonomous engine for materials discovery." }}
+
+Solbion builds autonomous laboratories for materials discovery: closed-loop experimentation driven by Bayesian optimisation and active learning, retrofitted onto existing synthesis and vacuum hardware.
+
+## Pages
+
+- [Home]({{ CANONICAL_SITEURL }}/): {{ LANDING_PAGE_SPEC.page_settings.page_title }}
+{% set specs = {'hardware': HARDWARE_SPEC, 'services': SERVICES_SPEC, 'data': DATA_SPEC, 'about': ABOUT_SPEC, 'contact': CONTACT_SPEC} -%}
+{% for p in pages -%}
+{% set spec = specs.get(p.slug) -%}
+- [{{ p.title }}]({{ CANONICAL_SITEURL }}/{{ p.url }}): {% if spec and spec.page_settings %}{{ spec.page_settings.meta_description }}{% elif p.slug == 'api' %}Register your interest for early access to the Solbion Data Consortium and orchestration API.{% else %}{{ p.title }}{% endif %}{{ "" }}
+{% endfor %}{{ "" }}
+## Contact
+
+- {{ CANONICAL_SITEURL }}/contact/

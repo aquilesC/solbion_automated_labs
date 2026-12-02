@@ -40,7 +40,7 @@
           "subheadline": "Collaborate beyond black-box architectures. Let us help you turn your existing vacuum chambers and deposition setups into programmable, open-access discovery platforms.",
           "primary_cta": {
             "label": "Schedule an Integration Audit",
-            "url": "/contact?intent=hardware",
+            "url": "/contact/?intent=hardware",
             "style": "Solid, Deep Teal Fill"
           },
           "secondary_cta": {
@@ -148,7 +148,7 @@
           "body": "Empower your team to programmatically control your R&D. Let's design the custom middleware and mechatronics to run active learning loops on your own terms.",
           "button": {
             "label": "Request an Integration Audit",
-            "url": "/contact",
+            "url": "/contact/",
             "style": "Solid, Deep Teal Fill, Centered"
           }
         }

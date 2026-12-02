@@ -28,3 +28,11 @@ This file outlines the project guidelines, technology stack, visual design const
 - **Communication Style:** Like a senior engineer sharing a breakthrough methodology with a peer. Focuses on multiplying capabilities and building ecosystems rather than enforcing vendor lock-in.
 - **Logo Concept:** "The Lattice Matrix" (Hexagonal grid representing packing in crystalline structures, with soft grey background dots, Lab Teal paths, and Terracotta Amber nodes).
 - **Imagery Policy:** Macro-photography of hardware (plasma plumes, flanges, silicon wafers) and high-fidelity data visualizations. *Never* use generic stock photos of scientists in lab coats holding colored liquids.
+
+## SEO Conventions
+- **Canonical host:** `https://solbion.com` (apex). `CANONICAL_SITEURL` in `pelicanconf.py` drives canonical tags, Open Graph URLs, JSON-LD, `sitemap.xml` and `llms.txt`. www must 301 to the apex (Cloudflare redirect rule).
+- **Internal links always end with a trailing slash** (`/hardware/`, `/contact/?intent=laas`). Slashless URLs trigger a 307 redirect on Cloudflare Pages.
+- **Never link to pages that do not exist** (e.g. `/docs/...`, `/dashboard/...`). Point CTAs at `/api/` or `/contact/` until such pages are built.
+- **Every new page** needs `page_settings.page_title` and `page_settings.meta_description` in its `.agents/*.json` spec (used for `<title>`, meta description, social cards and `llms.txt`), and its spec must be added to the `specs` map in `themes/solbion/templates/llms.html`.
+- **Generated files:** `sitemap.xml` and `llms.txt` are Pelican direct templates (`sitemap.html`, `llms.html`); `robots.txt` lives in `content/extra/`. The social card is `content/extra/og-default.png` (1200×630).
+- **Analytics:** set `GOOGLE_ANALYTICS_ID` in `publishconf.py` only, so local builds never send hits.

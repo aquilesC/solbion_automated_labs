@@ -7,7 +7,12 @@ from pelicanconf import *
 SITEURL = 'https://solbion.com'
 RELATIVE_URLS = False
 
-FEED_ALL_ATOM = 'feeds/all.atom.xml'
-CATEGORY_FEED_ATOM = 'feeds/{slug}.atom.xml'
+# No articles are published, so feeds would be empty; keep them off.
+FEED_ALL_ATOM = None
+CATEGORY_FEED_ATOM = None
+
+# GA4 property 349563639 (solbion.com). Paste the web stream's measurement ID
+# from GA Admin -> Data streams (format G-XXXXXXXXXX).
+GOOGLE_ANALYTICS_ID = 'G-VZ2ZE0EPVG'
 
 DELETE_OUTPUT_DIRECTORY = True

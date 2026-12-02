@@ -40,7 +40,7 @@
           "subheadline": "Accelerate your R&D pipelines. Collapse months of traditional trial-and-error into a rapid automated campaign, gaining the optimized formulation and a full map of the search space.",
           "primary_cta": {
             "label": "Request a Pilot Proposal",
-            "url": "/contact?intent=laas_pilot",
+            "url": "/contact/?intent=laas_pilot",
             "style": "Solid, Deep Teal Fill, Large"
           },
           "secondary_cta": {
@@ -142,7 +142,7 @@
           "body": "Whether you are a deep-tech spinout scaleup or an established enterprise team, we can design high-throughput experiments to de-risk your development path together.",
           "button": {
             "label": "Book a Scoping Session",
-            "url": "/contact",
+            "url": "/contact/",
             "style": "Solid, Deep Teal Fill, Centered"
           }
         }
@@ -157,16 +157,16 @@
             {
               "title": "Platform",
               "links": [
-                { "label": "System Integration", "url": "/hardware" },
-                { "label": "Lab-as-a-Service", "url": "/services" },
-                { "label": "Data Consortium", "url": "/data" }
+                { "label": "System Integration", "url": "/hardware/" },
+                { "label": "Lab-as-a-Service", "url": "/services/" },
+                { "label": "Data Consortium", "url": "/data/" }
               ]
             },
             {
               "title": "Company",
               "links": [
-                { "label": "About Us", "url": "/about" },
-                { "label": "Contact", "url": "/contact" }
+                { "label": "About Us", "url": "/about/" },
+                { "label": "Contact", "url": "/contact/" }
               ]
             }
           ]

@@ -42,7 +42,7 @@
           "subheadline": "Ground your internal AI models in thousands of physical, standardized data points. We provide the highest-fidelity, machine-readable training data for materials science, mapping both breakthroughs and invaluable synthesis failures.",
           "primary_cta": {
             "label": "Read the API Docs",
-            "url": "/docs/api",
+            "url": "/api/",
             "style": "Solid, Deep Teal Fill"
           },
           "secondary_cta": {
@@ -133,7 +133,7 @@
           "body": "Active learning and physical simulation thrive on high-quality empirical data. Connect to the Solbion database to train your algorithms on verified experimental loops.",
           "button": {
             "label": "Generate API Key",
-            "url": "/dashboard/register",
+            "url": "/api/",
             "style": "Solid, Deep Teal Fill, Centered"
           }
         }
@@ -148,16 +148,16 @@
             {
               "title": "Platform",
               "links": [
-                { "label": "System Integration", "url": "/hardware" },
-                { "label": "Lab-as-a-Service", "url": "/services" },
-                { "label": "Data Consortium", "url": "/data" }
+                { "label": "System Integration", "url": "/hardware/" },
+                { "label": "Lab-as-a-Service", "url": "/services/" },
+                { "label": "Data Consortium", "url": "/data/" }
               ]
             },
             {
               "title": "Developer Hub",
               "links": [
-                { "label": "API Reference", "url": "/docs/api" },
-                { "label": "Data Schemas", "url": "/docs/schemas" },
+                { "label": "API Reference", "url": "/api/" },
+                { "label": "Data Schemas", "url": "/api/" },
                 { "label": "GitHub", "url": "https://github.com/solbion" }
               ]
             }

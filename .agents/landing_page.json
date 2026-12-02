@@ -29,14 +29,14 @@
           },
           "brand_name": "Solbion",
           "nav_links": [
-            { "label": "System Integration", "url": "/hardware" },
-            { "label": "Lab-as-a-Service", "url": "/services" },
-            { "label": "Data Consortium", "url": "/data" },
-            { "label": "About", "url": "/about" }
+            { "label": "System Integration", "url": "/hardware/" },
+            { "label": "Lab-as-a-Service", "url": "/services/" },
+            { "label": "Data Consortium", "url": "/data/" },
+            { "label": "About", "url": "/about/" }
           ],
           "cta_button": {
             "label": "Access API",
-            "url": "/api",
+            "url": "/api/",
             "style": "Outline, Deep Teal"
           }
         }
@@ -50,7 +50,7 @@
           "subheadline": "Solbion is a collaborative platform for automated materials discovery. We link experimental hardware with shared active learning loops to help research teams explore multi-dimensional search spaces together.",
           "primary_cta": {
             "label": "Request an R&D Pilot",
-            "url": "/contact?intent=laas",
+            "url": "/contact/?intent=laas",
             "style": "Solid, Deep Teal Fill"
           },
           "secondary_cta": {
@@ -90,7 +90,7 @@
               "body": "Bring autonomy to your own facility. We retrofit legacy and commoditized OEM thin-film deposition and spark ablation hardware with custom mechatronics, inline metrology, and our open-architecture Python orchestration layer.",
               "cta": {
                 "label": "Explore Custom Hardware",
-                "url": "/hardware",
+                "url": "/hardware/",
                 "style": "Text Link with Arrow"
               }
             },
@@ -101,7 +101,7 @@
               "body": "Rent our centralized high-throughput discovery engine. Define your performance metrics—such as sub-5nm semiconductor layers or non-PGM catalysts—and let our active learning loops screen up to 500 alloy combinations a week.",
               "cta": {
                 "label": "Request an R&D Pilot",
-                "url": "/services",
+                "url": "/services/",
                 "style": "Text Link with Arrow"
               }
             },
@@ -112,7 +112,7 @@
               "body": "Fuel your internal machine learning architectures with physical reality. Subscribe to a continuous, cleanly formatted stream of standardized metadata, mapping both highly optimized material recipes and valuable synthesis failures.",
               "cta": {
                 "label": "Access Data API",
-                "url": "/data",
+                "url": "/data/",
                 "style": "Text Link with Arrow"
               }
             }
@@ -152,7 +152,7 @@
           "body": "Bring speed and transparency to your materials development. Let's design custom automated setups, run high-throughput campaigns, or share standardized datasets to move clean science forward.",
           "button": {
             "label": "Book a Scoping Session",
-            "url": "/contact",
+            "url": "/contact/",
             "style": "Solid, Deep Teal Fill, Centered"
           }
         }
@@ -167,22 +167,22 @@
             {
               "title": "Platform",
               "links": [
-                { "label": "System Integration", "url": "/hardware" },
-                { "label": "Lab-as-a-Service", "url": "/services" },
-                { "label": "Data Consortium", "url": "/data" }
+                { "label": "System Integration", "url": "/hardware/" },
+                { "label": "Lab-as-a-Service", "url": "/services/" },
+                { "label": "Data Consortium", "url": "/data/" }
               ]
             },
             {
               "title": "Company",
               "links": [
-                { "label": "About Us", "url": "/about" },
-                { "label": "Contact", "url": "/contact" }
+                { "label": "About Us", "url": "/about/" },
+                { "label": "Contact", "url": "/contact/" }
               ]
             },
             {
               "title": "Developer Hub",
               "links": [
-                { "label": "Access API", "url": "/api" }
+                { "label": "Access API", "url": "/api/" }
               ]
             }
           ]

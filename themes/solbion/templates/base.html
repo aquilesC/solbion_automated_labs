@@ -8,6 +8,71 @@
     <!-- Meta tags for SEO -->
     <meta name="description" content="{% block description %}{{ LANDING_PAGE_SPEC.page_settings.meta_description or "Solbion is the autonomous engine for materials discovery." }}{% endblock %}">
     
+    {# Canonical URL: derived from the output path so every page gets one, always on the apex host #}
+    {%- set canonical_path = (output_file or 'index.html')|replace('index.html', '') -%}
+    {%- set canonical_url = CANONICAL_SITEURL ~ '/' ~ canonical_path -%}
+    {%- set og_image = CANONICAL_SITEURL ~ '/' ~ DEFAULT_OG_IMAGE -%}
+    {% block robots %}{% endblock %}
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    <!-- Open Graph / social cards -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ SITENAME }}">
+    <meta property="og:title" content="{{ self.title()|striptags|trim }}">
+    <meta property="og:description" content="{{ self.description()|striptags|trim }}">
+    <meta property="og:url" content="{{ canonical_url }}">
+    <meta property="og:image" content="{{ og_image }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ self.title()|striptags|trim }}">
+    <meta name="twitter:description" content="{{ self.description()|striptags|trim }}">
+    <meta name="twitter:image" content="{{ og_image }}">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {{ {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": CANONICAL_SITEURL ~ "/#organization",
+                "name": SITENAME,
+                "url": CANONICAL_SITEURL ~ "/",
+                "logo": CANONICAL_SITEURL ~ "/favicon.svg",
+                "description": LANDING_PAGE_SPEC.page_settings.meta_description if LANDING_PAGE_SPEC.page_settings else "Solbion is the autonomous engine for materials discovery."
+            },
+            {
+                "@type": "WebSite",
+                "@id": CANONICAL_SITEURL ~ "/#website",
+                "name": SITENAME,
+                "url": CANONICAL_SITEURL ~ "/",
+                "publisher": {"@id": CANONICAL_SITEURL ~ "/#organization"}
+            },
+            {
+                "@type": "WebPage",
+                "@id": canonical_url ~ "#webpage",
+                "url": canonical_url,
+                "name": self.title()|striptags|trim,
+                "description": self.description()|striptags|trim,
+                "isPartOf": {"@id": CANONICAL_SITEURL ~ "/#website"},
+                "about": {"@id": CANONICAL_SITEURL ~ "/#organization"}
+            }
+        ]
+    }|tojson }}
+    </script>
+
+    {% if GOOGLE_ANALYTICS_ID %}
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ GOOGLE_ANALYTICS_ID }}"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', '{{ GOOGLE_ANALYTICS_ID }}');
+    </script>
+    {% endif %}
+
     <!-- Declaring light theme support for browser UI / scrollbars -->
     <meta name="color-scheme" content="light">
     

@@ -86,7 +86,31 @@ STATIC_PATHS = ['images', 'extra']
 EXTRA_PATH_METADATA = {
     'extra/favicon.svg': {'path': 'favicon.svg'},
     'extra/favicon.ico': {'path': 'favicon.ico'},
+    'extra/robots.txt': {'path': 'robots.txt'},
+    'extra/og-default.png': {'path': 'og-default.png'},
 }
+
+# --- SEO -------------------------------------------------------------------
+# Canonical host: apex domain (www should 301 here via a Cloudflare redirect rule).
+CANONICAL_SITEURL = 'https://solbion.com'
+DEFAULT_OG_IMAGE = 'og-default.png'
+
+# Only render real pages. The site has no articles, so archives/tags/categories/
+# authors pages are empty and should not be published or indexed.
+DIRECT_TEMPLATES = ['index', 'sitemap', 'llms']
+SITEMAP_SAVE_AS = 'sitemap.xml'
+LLMS_SAVE_AS = 'llms.txt'
+ARCHIVES_SAVE_AS = ''
+AUTHORS_SAVE_AS = ''
+CATEGORIES_SAVE_AS = ''
+TAGS_SAVE_AS = ''
+AUTHOR_SAVE_AS = ''
+CATEGORY_SAVE_AS = ''
+TAG_SAVE_AS = ''
+
+# Google Analytics 4 measurement ID (G-XXXXXXXXXX). Set in publishconf.py so the
+# tag never fires on local development builds.
+GOOGLE_ANALYTICS_ID = ''
 
 # Feed generation (disabled for local development)
 FEED_ALL_ATOM = None
