@@ -92,7 +92,7 @@ EXTRA_PATH_METADATA = {
 
 # --- SEO -------------------------------------------------------------------
 # Canonical host: apex domain (www should 301 here via a Cloudflare redirect rule).
-CANONICAL_SITEURL = 'https://solbion.com'
+CANONICAL_SITEURL = 'https://www.solbion.com'
 DEFAULT_OG_IMAGE = 'og-default.png'
 
 # Only render real pages. The site has no articles, so archives/tags/categories/

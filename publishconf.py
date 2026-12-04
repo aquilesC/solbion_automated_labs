@@ -4,7 +4,7 @@ sys.path.append(os.curdir)
 from pelicanconf import *
 
 # If your site is available via HTTPS, make sure SITEURL begins with https://
-SITEURL = 'https://solbion.com'
+SITEURL = 'https://www.solbion.com'
 RELATIVE_URLS = False
 
 # No articles are published, so feeds would be empty; keep them off.

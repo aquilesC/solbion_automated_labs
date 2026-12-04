@@ -30,7 +30,7 @@ This file outlines the project guidelines, technology stack, visual design const
 - **Imagery Policy:** Macro-photography of hardware (plasma plumes, flanges, silicon wafers) and high-fidelity data visualizations. *Never* use generic stock photos of scientists in lab coats holding colored liquids.
 
 ## SEO Conventions
-- **Canonical host:** `https://solbion.com` (apex). `CANONICAL_SITEURL` in `pelicanconf.py` drives canonical tags, Open Graph URLs, JSON-LD, `sitemap.xml` and `llms.txt`. www must 301 to the apex (Cloudflare redirect rule).
+- **Canonical host:** `https://www.solbion.com` (www; changed from apex on 2026-12-03 at the owner's request). `CANONICAL_SITEURL` in `pelicanconf.py` drives canonical tags, Open Graph URLs, JSON-LD, `sitemap.xml` and `llms.txt`. The apex must 301 to www (Cloudflare redirect rule).
 - **Internal links always end with a trailing slash** (`/hardware/`, `/contact/?intent=laas`). Slashless URLs trigger a 307 redirect on Cloudflare Pages.
 - **Never link to pages that do not exist** (e.g. `/docs/...`, `/dashboard/...`). Point CTAs at `/api/` or `/contact/` until such pages are built.
 - **Every new page** needs `page_settings.page_title` and `page_settings.meta_description` in its `.agents/*.json` spec (used for `<title>`, meta description, social cards and `llms.txt`), and its spec must be added to the `specs` map in `themes/solbion/templates/llms.html`.

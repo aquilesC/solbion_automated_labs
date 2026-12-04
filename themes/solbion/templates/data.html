@@ -209,7 +209,7 @@
                         </ul>
                     </div>
                     
-                    <a href="/contact?intent={% if is_enterprise %}enterprise_data{% else %}startup_data{% endif %}" class="inline-flex items-center justify-center px-8 py-3 w-full font-headers text-xs font-bold uppercase tracking-wider rounded-button border {% if is_enterprise %}bg-accent border-accent text-white hover:bg-accent-hover hover:border-accent-hover hover:shadow-card-hover{% else %}bg-transparent border-baseline text-text-primary hover:border-accent hover:text-accent hover:bg-accent/5{% endif %} transition-all duration-300">
+                    <a href="/contact/?intent={% if is_enterprise %}enterprise_data{% else %}startup_data{% endif %}" class="inline-flex items-center justify-center px-8 py-3 w-full font-headers text-xs font-bold uppercase tracking-wider rounded-button border {% if is_enterprise %}bg-accent border-accent text-white hover:bg-accent-hover hover:border-accent-hover hover:shadow-card-hover{% else %}bg-transparent border-baseline text-text-primary hover:border-accent hover:text-accent hover:bg-accent/5{% endif %} transition-all duration-300">
                         {{ tier.cta }}
                     </a>
                 </div>

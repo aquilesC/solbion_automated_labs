@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://solbion.com/sitemap.xml
+Sitemap: https://www.solbion.com/sitemap.xml
